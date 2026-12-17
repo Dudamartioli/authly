@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Authly | Sua identidade. Seu controle.</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/main.js" defer></script>
+</head>
+<body class="min-h-screen text-rose-white antialiased">
+  <div class="mx-auto flex min-h-screen max-w-6xl flex-col px-6 py-8 md:px-12">
+    <header class="flex items-center justify-between gap-4">
+      <a href="/" class="text-3xl font-bold tracking-tight">authly<span class="text-rose-accent">.</span></a>
+      <span class="rounded-full border border-rose-accent/25 px-3 py-1.5 text-xs text-rose-soft">Em desenvolvimento · 01</span>
+    </header>
+    <main class="flex flex-1 items-center py-12">
+      <div class="panel grid w-full overflow-hidden rounded-[2rem] border border-rose-accent/15 bg-rose-panel md:grid-cols-2">
+        <section class="flex flex-col justify-between bg-linear-to-br from-rose-card to-rose-ink p-8 md:p-12">
+          <p class="text-xs font-semibold tracking-[.22em] text-rose-accent uppercase">Identity &amp; access</p>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit"></div><div class="orbit inner"></div>
+            <svg class="shield" viewBox="0 0 150 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="rose" x1="0" y1="0" x2="150" y2="180" gradientUnits="userSpaceOnUse"><stop stop-color="#F6D4E4"/><stop offset="1" stop-color="#9A648C"/></linearGradient></defs>
+              <path d="M75 8 139 34v48c0 43-30 71-64 90C41 153 11 125 11 82V34L75 8Z" fill="#392638" stroke="url(#rose)" stroke-width="3"/>
+              <path d="M75 22 126 43v39c0 35-23 59-51 75-28-16-51-40-51-75V43l51-21Z" stroke="#E9A8C8" stroke-opacity=".35"/>
+              <rect x="53" y="80" width="44" height="39" rx="10" fill="url(#rose)"/><path d="M61 80V66a14 14 0 0 1 28 0v14" stroke="#F6D4E4" stroke-width="5"/><circle cx="75" cy="96" r="4" fill="#392638"/><path d="M75 97v10" stroke="#392638" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div><h1 class="text-4xl font-semibold tracking-tight md:text-5xl">Sua identidade.<br><span class="text-rose-accent">Seu controle.</span></h1><p class="mt-4 max-w-sm text-sm leading-relaxed text-rose-muted">Uma nova experiência de gerenciamento de identidade, com segurança e simplicidade.</p></div>
+        </section>
+        <section class="flex flex-col justify-center p-8 md:p-12" aria-labelledby="status-title">
+          <p class="mb-3 text-xs font-semibold uppercase tracking-widest text-rose-accent">Ambiente inicial</p>
+          <h2 id="status-title" class="text-3xl font-semibold tracking-tight">Tudo começa aqui.</h2>
+          <p class="mt-3 text-sm leading-relaxed text-rose-muted">A base do Authly está pronta para ser configurada. Verifique se a interface consegue se comunicar com o servidor.</p>
+          <div class="mt-8 rounded-2xl border border-rose-accent/20 bg-rose-ink/65 p-5">
+            <div class="flex items-center justify-between gap-3"><span class="text-sm font-semibold">Conexão com a API</span><span id="indicator" class="h-2.5 w-2.5 rounded-full bg-rose-muted" aria-hidden="true"></span></div>
+            <p id="status" role="status" class="mt-2 text-sm text-rose-muted">Aguardando verificação.</p>
+          </div>
+          <button id="check-api" type="button" class="action mt-5 w-full cursor-pointer rounded-xl bg-rose-accent px-5 py-4 font-semibold text-rose-ink disabled:cursor-wait disabled:opacity-70">Verificar conexão</button>
+          <p class="mt-6 text-xs leading-relaxed text-rose-muted">Cadastro, login e gerenciamento de contas serão disponibilizados nos próximos blocos.</p>
+        </section>
+      </div>
+    </main>
+    <footer class="flex flex-wrap justify-between gap-3 text-xs text-rose-muted"><span>Authly · Projeto de portfólio</span><span>Rose Graphite / Bloco 02</span></footer>
+  </div>
+</body>
+</html>
